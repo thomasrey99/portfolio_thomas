@@ -7,9 +7,10 @@
         {
             "id": 1,
             "title": "Ingeniería en Sistemas de Información",
-            "institution": "Universidad Tecnológica Nacional (UTN)",
-            "period": "Mar 2025 – Actualidad (Est. Dic 2030)",
-            "description": "Estudiante de segundo año de Ingeniería en Sistemas de Información.",
+            "institution": "Universidad Tecnológica Nacional (UTN FRBA)",
+            "period": "Mar 2025 – Actualidad (Est. Dic 2032)",
+            "status": "En curso",
+            "description": "Carrera de grado en curso en la Facultad Regional Buenos Aires.",
             "bullets": [
                 "Algoritmos y Estructuras de Datos",
                 "Arquitectura de Computadoras",
@@ -21,8 +22,8 @@
         {
             "id": 2,
             "title": "Bootcamp Full Stack Developer",
-            "institution": "Soy Henry",
-            "period": "Dic 2023",
+            "institution": "Henry",
+            "period": "Ene 2023 – Nov 2023",
             "description": "Bootcamp intensivo de desarrollo web full stack (más de 800 horas).",
             "bullets": [
                 "JavaScript, TypeScript, React, Next.js",
@@ -33,21 +34,41 @@
         },
         {
             "id": 3,
-            "title": "Desarrollador Backend Java",
-            "institution": "Digital House",
-            "period": "2023",
-            "description": "Desarrollo backend con Java y Spring Boot.",
+            "title": "IBM watsonx",
+            "institution": "IBM",
+            "description": "Capacitaciones en las herramientas de IA y automatización de IBM.",
             "bullets": [
-                "Desarrollo de APIs REST",
-                "Spring Boot",
-                "Lógica de negocio y persistencia"
+                "watsonx Orchestrate",
+                "watsonx.ai",
+                "watsonx Discovery"
             ]
         },
         {
             "id": 4,
+            "title": "Python, Java y Power BI",
+            "institution": "Digital House",
+            "period": "Oct 2025 – Mar 2026",
+            "description": "Tres cursos de especialización técnica.",
+            "bullets": [
+                "Backend con Java y Spring Boot (Oct 2025)",
+                "Python Developer (Feb 2026)",
+                "Power BI (Mar 2026)"
+            ]
+        },
+        {
+            "id": 5,
+            "title": "Otras certificaciones",
+            "description": "Certificaciones complementarias de desarrollo web y seguridad.",
+            "bullets": [
+                "Desarrollo web con HTML5 y CSS3",
+                "Vulnerability Management"
+            ]
+        },
+        {
+            "id": 6,
             "title": "Técnico Electromecánico",
-            "institution": "Escuela Técnica N.º 2 \"Gendarmería Nacional\"",
-            "period": "Dic 2018",
+            "institution": "Escuela de Enseñanza Técnica N.º 2 \"Gendarmería Nacional\"",
+            "period": "2012 – Dic 2018",
             "description": "Título técnico en electromecánica.",
             "bullets": [
                 "Circuitos eléctricos",
@@ -56,11 +77,11 @@
             ]
         },
         {
-            "id": 5,
+            "id": 7,
             "title": "Inglés B2",
-            "institution": "Meeting Point Institute",
-            "period": "Mar 2024 – Actualidad",
-            "description": "Nivel de inglés intermedio-alto (B2).",
+            "institution": "Instituto Meeting Point",
+            "period": "Mar 2025 – Dic 2025",
+            "description": "Nivel de inglés intermedio-alto (B2). Cursada de 4.º año.",
             "bullets": [
                 "Lectura y escritura avanzada",
                 "Expresión oral y comprensión auditiva intermedia"

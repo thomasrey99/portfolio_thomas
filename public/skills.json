@@ -1,29 +1,174 @@
 [
-  { "name": "Java", "color": "red" },
-  { "name": "C#", "color": "red" },
-  { "name": "C++", "color": "red" },
-  { "name": "Python", "color": "red" },
-  { "name": "Javascript", "color": "red" },
-  { "name": "Typescript", "color": "red" },
-  { "name": "HTML", "color": "orange" },
-  { "name": "CSS", "color": "orange" },
-  { "name": "React", "color": "green" },
-  { "name": "Next.js", "color": "green" },
-  { "name": "Angular", "color": "green" },
-  { "name": "Redux Toolkit", "color": "green" },
-  { "name": "Node", "color": "green" },
-  { "name": "Express", "color": "green" },
-  { "name": "Sequelize", "color": "green" },
-  { "name": "SQL", "color": "purple" },
-  { "name": "Postgres SQL", "color": "purple" },
-  { "name": "MySQL", "color": "purple" },
-  { "name": "Tailwind CSS", "color": "orange" },
-  { "name": "Bootstrap", "color": "orange" },
-  { "name": "SASS", "color": "orange" },
-  { "name": "Vite", "color": "yellow" },
-  { "name": "Next/UI", "color": "yellow" },
-  { "name": "Wordpress", "color": "yellow" },
-  { "name": "Data Analysis", "color": "blue" },
-  { "name": "Reporting", "color": "blue" },
-  { "name": "Critical Thinking", "color": "blue" }
+  {
+    "name": "Java",
+    "color": "red"
+  },
+  {
+    "name": "C#",
+    "color": "red"
+  },
+  {
+    "name": "C++",
+    "color": "red"
+  },
+  {
+    "name": "Python",
+    "color": "red"
+  },
+  {
+    "name": "Javascript",
+    "color": "red"
+  },
+  {
+    "name": "Typescript",
+    "color": "red"
+  },
+  {
+    "name": "HTML",
+    "color": "orange"
+  },
+  {
+    "name": "CSS",
+    "color": "orange"
+  },
+  {
+    "name": "React",
+    "color": "green"
+  },
+  {
+    "name": "Next.js",
+    "color": "green"
+  },
+  {
+    "name": "Angular",
+    "color": "green"
+  },
+  {
+    "name": "Redux Toolkit",
+    "color": "green"
+  },
+  {
+    "name": "Node",
+    "color": "green"
+  },
+  {
+    "name": "Express",
+    "color": "green"
+  },
+  {
+    "name": "FastAPI",
+    "color": "green"
+  },
+  {
+    "name": "Spring Boot",
+    "color": "green"
+  },
+  {
+    "name": "Sequelize",
+    "color": "green"
+  },
+  {
+    "name": "SQL",
+    "color": "purple"
+  },
+  {
+    "name": "Postgres SQL",
+    "color": "purple"
+  },
+  {
+    "name": "MySQL",
+    "color": "purple"
+  },
+  {
+    "name": "Qdrant",
+    "color": "purple"
+  },
+  {
+    "name": "Tailwind CSS",
+    "color": "orange"
+  },
+  {
+    "name": "Bootstrap",
+    "color": "orange"
+  },
+  {
+    "name": "SASS",
+    "color": "orange"
+  },
+  {
+    "name": "Vite",
+    "color": "yellow"
+  },
+  {
+    "name": "Next/UI",
+    "color": "yellow"
+  },
+  {
+    "name": "Wordpress",
+    "color": "yellow"
+  },
+  {
+    "name": "Git",
+    "color": "yellow"
+  },
+  {
+    "name": "Docker",
+    "color": "yellow"
+  },
+  {
+    "name": "Figma",
+    "color": "yellow"
+  },
+  {
+    "name": "APIs REST",
+    "color": "yellow"
+  },
+  {
+    "name": "Flowise",
+    "color": "yellow"
+  },
+  {
+    "name": "n8n",
+    "color": "yellow"
+  },
+  {
+    "name": "IBM watsonx",
+    "color": "yellow"
+  },
+  {
+    "name": "RAG",
+    "color": "yellow"
+  },
+  {
+    "name": "LLM",
+    "color": "yellow"
+  },
+  {
+    "name": "Power BI",
+    "color": "yellow"
+  },
+  {
+    "name": "Twilio",
+    "color": "yellow"
+  },
+  {
+    "name": "Data Analysis",
+    "color": "blue"
+  },
+  {
+    "name": "Reporting",
+    "color": "blue"
+  },
+  {
+    "name": "Critical Thinking",
+    "color": "blue"
+  },
+  {
+    "name": "NestJS",
+    "color": "green"
+  },
+  {
+    "name": "Data Cleaning",
+    "color": "blue"
+  }
 ]

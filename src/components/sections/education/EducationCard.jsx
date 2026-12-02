@@ -1,22 +1,43 @@
+// `period`, `status` e `institution` son opcionales (ej.: capacitaciones sin fecha exacta).
+// `status` ("En curso" / "In progress") destaca lo que sigue vigente.
 const EducationCard = ({ item }) => {
+  const hasHeader = item.period || item.status;
+
   return (
-    <div className="relative p-8 rounded-2xl bg-white/70 backdrop-blur-xl border border-violet-200 shadow-lg hover:shadow-violet-200/40 transition-all duration-300 hover:-translate-y-1">
+    <div
+      className={`flex h-full flex-col rounded-2xl border bg-white p-6 sm:p-7 ${
+        item.status ? "border-primary/30" : "border-black/5"
+      }`}
+    >
+      {hasHeader && (
+        <div className="flex items-start justify-between gap-3 text-sm">
+          {item.period && (
+            <span className="font-semibold text-violet-600">{item.period}</span>
+          )}
+          {item.status && (
+            <span className="ml-auto shrink-0 rounded-full bg-primary/10 px-2.5 py-0.5 text-xs font-semibold text-primary">
+              {item.status}
+            </span>
+          )}
+        </div>
+      )}
 
-      <span className="absolute top-4 right-4 text-xs px-3 py-1 rounded-full bg-violet-100 text-violet-700 font-semibold">
-        {item.period}
-      </span>
+      <h3 className="mt-3 text-xl font-bold leading-snug text-[#111]">
+        {item.title}
+      </h3>
+      {item.institution && (
+        <p className="mt-1 text-sm font-medium text-gray-500">{item.institution}</p>
+      )}
 
-      <h3 className="text-2xl font-semibold">{item.title}</h3>
-      <p className="text-sm text-violet-600 font-medium mt-1">{item.institution}</p>
+      <p className="mt-4 leading-[1.7] text-[#666]">{item.description}</p>
 
-      <p className="mt-4 text-[#666] leading-[1.7]">
-        {item.description}
-      </p>
-
-      <ul className="mt-5 space-y-2 text-[#666] text-sm leading-[1.6]">
+      <ul className="mt-5 space-y-2 text-sm leading-[1.6] text-[#666]">
         {item.bullets.map((b, i) => (
-          <li key={item.id + i} className="flex gap-2 items-start">
-            <span className="mt-2 w-2 h-2 rounded-full bg-violet-600" />
+          <li key={`${item.id}-${i}`} className="flex items-start gap-3">
+            <span
+              aria-hidden="true"
+              className="mt-[0.5rem] h-1.5 w-1.5 shrink-0 rounded-full bg-violet-500"
+            />
             {b}
           </li>
         ))}

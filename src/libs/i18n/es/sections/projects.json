@@ -5,40 +5,74 @@
   },
   "projects": [
     {
+      "id": "3",
+      "name": "Agente de IA para TBcargo",
+      "sub": "Asistente conversacional en Next.js, impulsado por un agente de Flowise, que consulta cargas, viajes e incidentes de un sistema de transporte de cargas.",
+      "img": "./agentes.png",
+      "description": [
+        "Asistente de IA integrado en una aplicación Next.js para TBcargo, un sistema de transporte de cargas nacionales e internacionales. Permite consultar cargas, viajes e incidentes con lenguaje natural.",
+        "El agente está construido en Flowise y cuenta con herramientas que consultan las APIs del sistema. Cada consulta usa el token del usuario autenticado, para que las respuestas respeten su autenticación.",
+        "Mi trabajo se centró en la interfaz y en la integración entre la experiencia conversacional, las APIs y la autenticación del usuario."
+      ],
+      "tools": [
+        { "name": "Next.js", "color": "green" },
+        { "name": "Flowise", "color": "yellow" },
+        { "name": "APIs REST", "color": "yellow" },
+        { "name": "Tailwind CSS", "color": "orange" },
+        { "name": "JavaScript", "color": "red" }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "API de búsqueda visual",
+      "sub": "Servicio en Python y FastAPI que encuentra propiedades inmobiliarias visualmente similares a partir de embeddings de imágenes.",
+      "img": "./infra.png",
+      "description": [
+        "Servicio de búsqueda por similitud de imágenes para el sector inmobiliario. Dada una imagen, devuelve propiedades visualmente parecidas.",
+        "Usa CLIP para generar los embeddings de las imágenes y Qdrant como base de datos vectorial para almacenarlos y recuperarlos por similitud. Todo se expone mediante una API en Python y FastAPI.",
+        "Es un servicio pensado para integrarse con aplicaciones web de clientes."
+      ],
+      "tools": [
+        { "name": "Python", "color": "red" },
+        { "name": "FastAPI", "color": "green" },
+        { "name": "CLIP", "color": "yellow" },
+        { "name": "Qdrant", "color": "purple" }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Vinculador de hechos",
+      "status": "En desarrollo",
+      "sub": "Sistema que sugiere posibles relaciones entre registros combinando datos estructurados y búsqueda semántica sobre descripciones, siempre con revisión humana.",
+      "img": "./infra.png",
+      "description": [
+        "Sistema en desarrollo que sugiere posibles relaciones entre registros a partir de datos estructurados y de la búsqueda semántica de sus descripciones.",
+        "Las sugerencias no son decisiones: cada relación propuesta pasa por una revisión humana antes de considerarse válida.",
+        "Por tratarse de un proyecto con información sensible, no hay demo pública."
+      ],
+      "tools": [
+        { "name": "Python", "color": "red" },
+        { "name": "Embeddings", "color": "yellow" },
+        { "name": "Qdrant", "color": "purple" }
+      ]
+    },
+    {
       "id": "1",
       "name": "Este portafolio",
       "img": "/portfolio.jpg",
       "sub": "Este es mi portafolio, el cual está construido con Next.js, Tailwind CSS, Next UI y CSS vanilla",
       "description": [
         "Este portafolio es una aplicación web personal construida con Next.js, JavaScript y Tailwind CSS, diseñada para mostrar mis proyectos, habilidades y experiencia profesional de una manera limpia y moderna.",
-        "Cuenta con una interfaz totalmente responsive, navegación fluida, secciones animadas y contenido dinámico cargado desde JSON, lo que permite una fácil escalabilidad y mantenimiento. El objetivo de este portafolio es demostrar no solo mis habilidades técnicas, sino también mi enfoque en la usabilidad, el rendimiento y la coherencia visual.",
-        "Cuenta con una interfaz totalmente responsive, navegación fluida, secciones animadas y contenido dinámico cargado desde JSON, lo que permite una fácil escalabilidad y mantenimiento. El objetivo de este portafolio es demostrar no solo mis habilidades técnicas, sino también mi enfoque en la usabilidad, el rendimiento y la coherencia visual."
+        "Cuenta con una interfaz totalmente responsive, navegación fluida y contenido cargado desde JSON, lo que permite una fácil escalabilidad y mantenimiento. El objetivo es demostrar no solo mis habilidades técnicas, sino también mi enfoque en la usabilidad, el rendimiento y la coherencia visual.",
+        "Está disponible en español e inglés, con rutas por idioma y metadatos SEO propios para cada proyecto."
       ],
       "tools": [
-        {
-          "name": "Next js",
-          "color": "green"
-        },
-        {
-          "name": "Tailwind css",
-          "color": "orange"
-        },
-        {
-          "name": "Next ui",
-          "color": "orange"
-        },
-        {
-          "name": "Javascript",
-          "color": "red"
-        },
-        {
-          "name": "CSS 3",
-          "color": "orange"
-        },
-        {
-          "name": "HTML 5",
-          "color": "orange"
-        }
+        { "name": "Next js", "color": "green" },
+        { "name": "Tailwind css", "color": "orange" },
+        { "name": "Next ui", "color": "orange" },
+        { "name": "Javascript", "color": "red" },
+        { "name": "CSS 3", "color": "orange" },
+        { "name": "HTML 5", "color": "orange" }
       ],
       "url": "https://portfolio-thomas-sigma.vercel.app/es"
     },
@@ -49,22 +83,13 @@
       "sub": "Aplicación web desarrollada con Next.js, JavaScript y Tailwind CSS, que consume la API pública de Rick and Morty para explorar personajes, buscar por nombre, aplicar filtros dinámicos y ver detalles.",
       "description": [
         "Rick and Morty Pedia es una aplicación web construida con Next.js y JavaScript que consume la API pública oficial de Rick and Morty para mostrar y explorar los personajes de la serie.",
-        "La aplicación permite a los usuarios navegar entre los personajes, buscar por nombre, aplicar filtros dinámicos y ver información detallada de cada personaje en una interfaz limpia y responsive. Se enfoca en el rendimiento, la usabilidad y una experiencia de navegación fluida, haciendo que sea fácil explorar todo el universo de Rick and Morty.",
+        "La aplicación permite a los usuarios navegar entre los personajes, buscar por nombre, aplicar filtros dinámicos y ver información detallada de cada personaje en una interfaz limpia y responsive. Se enfoca en el rendimiento, la usabilidad y una experiencia de navegación fluida.",
         "Este proyecto demuestra mi capacidad para integrar APIs de terceros, gestionar datos dinámicos y construir aplicaciones frontend escalables con tecnologías modernas."
       ],
       "tools": [
-        {
-          "name": "Next js",
-          "color": "green"
-        },
-        {
-          "name": "Tailwind css",
-          "color": "orange"
-        },
-        {
-          "name": "Javascript",
-          "color": "red"
-        }
+        { "name": "Next js", "color": "green" },
+        { "name": "Tailwind css", "color": "orange" },
+        { "name": "Javascript", "color": "red" }
       ],
       "url": "https://rm-pedia.vercel.app/characters"
     }

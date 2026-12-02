@@ -5,21 +5,21 @@
   },
   "about": {
     "title": "Conóceme",
-    "info1": "Soy un desarrollador web enfocado en resolver problemas y crear sitios web y aplicaciones que contribuyan al éxito de tu marca. Puedes ver algunos de mis trabajos en la sección de Proyectos.",
-    "info2": "Como desarrollador, siempre estoy enfocado en mejorar mis habilidades, optimizar mi código y aprender nuevas tecnologías. Disfruto estar en constante evolución profesional, participar en proyectos desafiantes que impulsen mi crecimiento y formar parte de equipos con una comunicación efectiva y colaborativa.",
+    "info1": "Soy desarrollador Full Stack con experiencia en aplicaciones web, servicios backend, inteligencia artificial y automatización de procesos. Comencé a programar en 2021 y trabajo profesionalmente en soluciones que integran software, datos y herramientas de IA para resolver necesidades concretas. Puedes ver algunos de mis trabajos en la sección de Proyectos.",
+    "info2": "Mi stack principal incluye JavaScript, TypeScript, React, Next.js, Node.js, Python y PostgreSQL, que complemento con FastAPI, Power BI, APIs REST, arquitecturas RAG y bases de datos vectoriales. Me interesan las oportunidades Full Stack, Frontend y Backend, y los proyectos de IA, automatización y análisis de datos, en equipos con una comunicación efectiva y colaborativa.",
     "contactButton": "Contacto"
   },
   "skill": {
     "title": "Habilidades",
-    "searchBarPlaceholder":"Escribe para buscar",
-    "notFound":"No existen coincidencias",
-    "skillTypes":{
-            "programmingLanguages": "Lengujes de programación",
-            "frameworksLibraries":"Frameworks & Librerias",
-            "uIStyling":"UI / Estilo",
-            "toolsDevOps":"Herramientas & DevOps",
-            "databases":"Bases de datos",
-            "softSkills":"Habilidades blandas"
+    "searchBarPlaceholder": "Escribe para buscar",
+    "notFound": "No existen coincidencias",
+    "skillTypes": {
+      "programmingLanguages": "Lenguajes de programación",
+      "frameworksLibraries": "Frameworks & Librerías",
+      "uIStyling": "UI / Estilo",
+      "toolsDevOps": "Herramientas & DevOps",
+      "databases": "Bases de datos",
+      "softSkills": "Habilidades blandas"
     }
   }
 }

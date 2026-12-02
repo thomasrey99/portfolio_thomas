@@ -5,40 +5,74 @@
   },
   "projects": [
     {
+      "id": "3",
+      "name": "AI Agent for TBcargo",
+      "sub": "Conversational assistant in Next.js, powered by a Flowise agent, that queries loads, trips and incidents of a freight transport system.",
+      "img":"./agentes.png",
+      "description": [
+        "AI assistant integrated into a Next.js application for TBcargo, a national and international freight transport system. It lets users query loads, trips and incidents in natural language.",
+        "The agent is built in Flowise and has tools that call the system's APIs. Each query uses the authenticated user's token, so answers respect that user's authentication.",
+        "My work focused on the interface and on the integration between the conversational experience, the APIs and user authentication."
+      ],
+      "tools": [
+        { "name": "Next.js", "color": "green" },
+        { "name": "Flowise", "color": "yellow" },
+        { "name": "REST APIs", "color": "yellow" },
+        { "name": "Tailwind CSS", "color": "orange" },
+        { "name": "JavaScript", "color": "red" }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Visual Search API",
+      "sub": "Python and FastAPI service that finds visually similar real estate properties from image embeddings.",
+      "img": "./infra.png",
+      "description": [
+        "Image similarity search service for the real estate sector. Given an image, it returns visually similar properties.",
+        "It uses CLIP to generate image embeddings and Qdrant as the vector database to store and retrieve them by similarity. Everything is exposed through a Python and FastAPI API.",
+        "The service is designed to plug into clients' web applications."
+      ],
+      "tools": [
+        { "name": "Python", "color": "red" },
+        { "name": "FastAPI", "color": "green" },
+        { "name": "CLIP", "color": "yellow" },
+        { "name": "Qdrant", "color": "purple" }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Fact Linker",
+      "status": "In development",
+      "sub": "System that suggests possible relationships between records by combining structured data and semantic search over descriptions, always with human review.",
+      "img": "./infra.png",
+      "description": [
+        "System in development that suggests possible relationships between records using structured data and semantic search over their descriptions.",
+        "Suggestions are not decisions: every proposed relationship goes through human review before it is considered valid.",
+        "Because the project involves sensitive information, there is no public demo."
+      ],
+      "tools": [
+        { "name": "Python", "color": "red" },
+        { "name": "Embeddings", "color": "yellow" },
+        { "name": "Qdrant", "color": "purple" }
+      ]
+    },
+    {
       "id": "1",
       "name": "This portfolio",
       "img": "/portfolio.jpg",
       "sub": "This is my portfolio, which is built with Next js, tailwind css, next UI and vanilla css",
       "description": [
         "This portfolio is a personal web application built with Next.js, JavaScript and Tailwind CSS, designed to showcase my projects, skills and professional experience in a clean and modern way.",
-        "It features a fully responsive interface, smooth navigation, animated sections and dynamic content loaded from JSON, allowing easy scalability and maintenance. The goal of this portfolio is to demonstrate not only my technical abilities, but also my focus on usability, performance and visual consistency.",
-        "It features a fully responsive interface, smooth navigation, animated sections and dynamic content loaded from JSON, allowing easy scalability and maintenance. The goal of this portfolio is to demonstrate not only my technical abilities, but also my focus on usability, performance and visual consistency."
+        "It features a fully responsive interface, smooth navigation and content loaded from JSON, allowing easy scalability and maintenance. The goal is to demonstrate not only my technical abilities, but also my focus on usability, performance and visual consistency.",
+        "It is available in Spanish and English, with per-language routes and dedicated SEO metadata for each project."
       ],
       "tools": [
-        {
-          "name": "Next js",
-          "color": "green"
-        },
-        {
-          "name": "Tailwind css",
-          "color": "orange"
-        },
-        {
-          "name": "Next ui",
-          "color": "orange"
-        },
-        {
-          "name": "Javascript",
-          "color": "red"
-        },
-        {
-          "name": "CSS 3",
-          "color": "orange"
-        },
-        {
-          "name": "HTML 5",
-          "color": "orange"
-        }
+        { "name": "Next js", "color": "green" },
+        { "name": "Tailwind css", "color": "orange" },
+        { "name": "Next ui", "color": "orange" },
+        { "name": "Javascript", "color": "red" },
+        { "name": "CSS 3", "color": "orange" },
+        { "name": "HTML 5", "color": "orange" }
       ],
       "url": "https://portfolio-thomas-sigma.vercel.app/en"
     },
@@ -49,22 +83,13 @@
       "sub": "Web application developed with Next.js, JavaScript, and Tailwind CSS, which consumes the Rick and Morty public API to explore characters, search by name, apply dynamic filters, and view details.",
       "description": [
         "Rick and Morty Pedia is a web application built with Next.js and JavaScript that consumes the official Rick and Morty public API to display and explore characters from the series.",
-        "The app allows users to browse characters, search by name, apply dynamic filters, and view detailed information about each character in a clean and responsive interface. It focuses on performance, usability, and a smooth navigation experience, making it easy to explore the entire Rick and Morty universe.",
+        "The app allows users to browse characters, search by name, apply dynamic filters, and view detailed information about each character in a clean and responsive interface. It focuses on performance, usability, and a smooth navigation experience.",
         "This project demonstrates my ability to integrate third-party APIs, manage dynamic data, and build scalable frontend applications with modern technologies."
       ],
       "tools": [
-        {
-          "name": "Next js",
-          "color": "green"
-        },
-        {
-          "name": "Tailwind css",
-          "color": "orange"
-        },
-        {
-          "name": "Javascript",
-          "color": "red"
-        }
+        { "name": "Next js", "color": "green" },
+        { "name": "Tailwind css", "color": "orange" },
+        { "name": "Javascript", "color": "red" }
       ],
       "url": "https://rm-pedia.vercel.app/characters"
     }

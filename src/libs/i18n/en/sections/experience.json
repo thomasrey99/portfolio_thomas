@@ -6,84 +6,66 @@
     "experiences": [
         {
             "id": 1,
-            "role": "Web Developer",
-            "company": "Buenos Aires City Police",
-            "period": "Apr 2025 – Jun 2025",
-            "description": "Development of internal web applications to automate administrative processes and improve operational efficiency.",
+            "role": "Full Stack Developer | AI & Automation",
+            "company": "Seemple Studio",
+            "period": "Jan 2024 – Present",
+            "status": "Current",
+            "description": "Web applications, backend services and artificial intelligence solutions for client projects.",
             "bullets": [
-                "Built automation tools with React and Node.js",
-                "Reduced process times from 30 min to 5 min",
-                "Collaborated with multidisciplinary teams"
+                "Frontend with Next.js, JavaScript and Tailwind CSS: responsive interfaces connected to APIs",
+                "APIs and backend services with Python and FastAPI to process information, implement features and integrate systems",
+                "AI agents and automation flows with Flowise, n8n and IBM watsonx Orchestrate, integrating language models with tools, APIs and data sources",
+                "Visual similarity search API for real estate (CLIP and Qdrant) and a conversational assistant for TBcargo"
             ],
             "skills": [
-                {
-                    "name": "React",
-                    "color": "green"
-                },
-                {
-                    "name": "Node.js",
-                    "color": "green"
-                },
-                {
-                    "name": "PostgreSQL",
-                    "color": "yellow"
-                },
-                {
-                    "name": "REST APIs",
-                    "color": "yellow"
-                }
+                { "name": "Next.js", "color": "green" },
+                { "name": "Tailwind CSS", "color": "orange" },
+                { "name": "Python", "color": "red" },
+                { "name": "FastAPI", "color": "green" },
+                { "name": "Flowise", "color": "yellow" },
+                { "name": "n8n", "color": "yellow" },
+                { "name": "IBM watsonx", "color": "yellow" },
+                { "name": "Qdrant", "color": "purple" }
             ]
         },
         {
             "id": 2,
-            "role": "Frontend Developer (Freelance)",
-            "company": "Seemple",
-            "period": "Jan 2024 – Dec 2024",
-            "description": "Design and development of modern, responsive web interfaces focused on usability and performance.",
+            "role": "Full Stack Developer | Data Analyst | AI & Automation",
+            "company": "Buenos Aires City Police",
+            "period": "Jan 2022 – Present",
+            "status": "Current",
+            "description": "Internal technology solutions that support operational work, automate processes and make information easier to analyze, adapted to institutional confidentiality requirements.",
             "bullets": [
-                "Next.js and React UI development",
-                "Tailwind CSS styling",
-                "Performance optimization"
+                "Development and maintenance of internal web applications, with frontend and backend features built around users' needs",
+                "Automation of manual, repetitive tasks; took part in tools that cut processes from 30 to 5 minutes",
+                "Data preparation, transformation and visualization with dashboards and query tools, including crime information in support of operational tasks",
+                "Conversational assistant for WhatsApp with n8n, language models, RAG and Twilio",
+                "Recognized as Outstanding Staff in 2024 and 2025"
             ],
             "skills": [
-                {
-                    "name": "Next.js",
-                    "color": "green"
-                },
-                {
-                    "name": "React",
-                    "color": "green"
-                },
-                {
-                    "name": "Tailwind CSS",
-                    "color": "green"
-                }
+                { "name": "React", "color": "green" },
+                { "name": "Node.js", "color": "green" },
+                { "name": "n8n", "color": "yellow" },
+                { "name": "Power BI", "color": "yellow" },
+                { "name": "Twilio", "color": "yellow" }
             ]
         },
         {
             "id": 3,
             "role": "Image Analyst",
             "company": "Buenos Aires City Police",
-            "period": "Apr 2019 – Present",
-            "description": "Visual data analysis for judicial investigations and public safety operations.",
+            "period": "Apr 2019 – Dec 2021",
+            "description": "Analysis of images and video records for investigations and public safety operations.",
             "bullets": [
-                "Video evidence analysis",
-                "Technical reporting",
-                "Awarded Outstanding Staff 2024"
+                "Analysis of video records of relevant criminal events in the City of Buenos Aires",
+                "Camera monitoring and image analysis supporting security tasks and incident follow-up",
+                "Reports on records of interest and communication of relevant information to operational teams",
+                "Handling of sensitive information according to institutional procedures"
             ],
             "skills": [
-                {
-                    "name": "Data Analysis",
-                    "color": "blue"
-                },
-                {
-                    "name": "Reporting",
-                    "color": "blue"
-                },
-                {
-                    "name": "Critical Thinking",
-                    "color": "blue"
-                }
+                { "name": "Data Analysis", "color": "blue" },
+                { "name": "Reporting", "color": "blue" },
+                { "name": "Critical Thinking", "color": "blue" }
             ]
         }
     ]

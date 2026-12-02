@@ -6,84 +6,66 @@
     "experiences": [
         {
             "id": 1,
-            "role": "Desarrollador Web",
-            "company": "Policía de la Ciudad de Buenos Aires",
-            "period": "Abr 2025 – Jun 2025",
-            "description": "Desarrollo de aplicaciones web internas para automatizar procesos administrativos y mejorar la eficiencia operativa.",
+            "role": "Full Stack Developer | IA y Automatización",
+            "company": "Seemple Studio",
+            "period": "Ene 2024 – Actualidad",
+            "status": "Actual",
+            "description": "Aplicaciones web, servicios backend y soluciones de inteligencia artificial para proyectos de clientes.",
             "bullets": [
-                "Construcción de herramientas de automatización con React y Node.js",
-                "Reducción de tiempos de proceso de 30 min a 5 min",
-                "Colaboración con equipos multidisciplinarios"
+                "Frontend con Next.js, JavaScript y Tailwind CSS: interfaces adaptables a distintos dispositivos y conectadas a APIs",
+                "APIs y servicios backend con Python y FastAPI para procesar información, implementar funcionalidades e integrar sistemas",
+                "Agentes de IA y flujos de automatización con Flowise, n8n e IBM watsonx Orchestrate, integrando modelos de lenguaje con herramientas, APIs y fuentes de datos",
+                "API de búsqueda por similitud visual para el sector inmobiliario (CLIP y Qdrant) y asistente conversacional para TBcargo"
             ],
             "skills": [
-                {
-                    "name": "React",
-                    "color": "green"
-                },
-                {
-                    "name": "Node.js",
-                    "color": "green"
-                },
-                {
-                    "name": "PostgreSQL",
-                    "color": "yellow"
-                },
-                {
-                    "name": "APIs REST",
-                    "color": "yellow"
-                }
+                { "name": "Next.js", "color": "green" },
+                { "name": "Tailwind CSS", "color": "orange" },
+                { "name": "Python", "color": "red" },
+                { "name": "FastAPI", "color": "green" },
+                { "name": "Flowise", "color": "yellow" },
+                { "name": "n8n", "color": "yellow" },
+                { "name": "IBM watsonx", "color": "yellow" },
+                { "name": "Qdrant", "color": "purple" }
             ]
         },
         {
             "id": 2,
-            "role": "Desarrollador Frontend (Freelance)",
-            "company": "Seemple",
-            "period": "Ene 2024 – Dic 2024",
-            "description": "Diseño y desarrollo de interfaces web modernas y responsivas, enfocadas en la usabilidad y el rendimiento.",
+            "role": "Full Stack Developer | Analista de Datos | IA y Automatización",
+            "company": "Policía de la Ciudad de Buenos Aires",
+            "period": "Ene 2022 – Actualidad",
+            "status": "Actual",
+            "description": "Soluciones tecnológicas internas para acompañar tareas operativas, automatizar procesos y facilitar el análisis de información, adaptadas a los requisitos de confidencialidad institucional.",
             "bullets": [
-                "Desarrollo de interfaces con Next.js y React",
-                "Estilizado con Tailwind CSS",
-                "Optimización de rendimiento"
+                "Desarrollo y mantenimiento de aplicaciones web internas, con funcionalidades de frontend y backend según las necesidades de los usuarios",
+                "Automatización de tareas manuales y repetitivas; participé en herramientas que redujeron procesos de 30 a 5 minutos",
+                "Preparación, transformación y visualización de datos con dashboards y herramientas de consulta, incluida información delictiva en apoyo a tareas operativas",
+                "Asistente conversacional para WhatsApp con n8n, modelos de lenguaje, RAG y Twilio",
+                "Reconocimiento como Personal Destacado en 2024 y 2025"
             ],
             "skills": [
-                {
-                    "name": "Next.js",
-                    "color": "green"
-                },
-                {
-                    "name": "React",
-                    "color": "green"
-                },
-                {
-                    "name": "Tailwind CSS",
-                    "color": "green"
-                }
+                { "name": "React", "color": "green" },
+                { "name": "Node.js", "color": "green" },
+                { "name": "n8n", "color": "yellow" },
+                { "name": "Power BI", "color": "yellow" },
+                { "name": "Twilio", "color": "yellow" }
             ]
         },
         {
             "id": 3,
             "role": "Analista de Imágenes",
             "company": "Policía de la Ciudad de Buenos Aires",
-            "period": "Abr 2019 – Presente",
-            "description": "Análisis de datos visuales para investigaciones judiciales y operaciones de seguridad pública.",
+            "period": "Abr 2019 – Dic 2021",
+            "description": "Análisis de imágenes y registros fílmicos para investigaciones y operaciones de seguridad pública.",
             "bullets": [
-                "Análisis de evidencia en video",
-                "Elaboración de informes técnicos",
-                "Reconocimiento como Personal Destacado 2024"
+                "Análisis de registros fílmicos de hechos delictivos relevantes ocurridos en la Ciudad Autónoma de Buenos Aires",
+                "Monitoreo de cámaras y análisis de imágenes en apoyo a tareas de seguridad y seguimiento de incidentes",
+                "Elaboración de informes sobre registros de interés y comunicación de información relevante a los equipos operativos",
+                "Manejo de información sensible conforme a los procedimientos institucionales"
             ],
             "skills": [
-                {
-                    "name": "Análisis de Datos",
-                    "color": "blue"
-                },
-                {
-                    "name": "Reportes",
-                    "color": "blue"
-                },
-                {
-                    "name": "Pensamiento Crítico",
-                    "color": "blue"
-                }
+                { "name": "Análisis de Datos", "color": "blue" },
+                { "name": "Reportes", "color": "blue" },
+                { "name": "Pensamiento Crítico", "color": "blue" }
             ]
         }
     ]

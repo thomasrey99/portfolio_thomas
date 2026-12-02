@@ -1,23 +1,29 @@
-const colorMap = {
-  red: "bg-red-100 text-red-700 hover:shadow-[0_0_12px_rgba(239,68,68,0.45)]",
-  green: "bg-green-100 text-green-700 hover:shadow-[0_0_12px_rgba(34,197,94,0.45)]",
-  orange: "bg-orange-100 text-orange-700 hover:shadow-[0_0_12px_rgba(249,115,22,0.45)]",
-  yellow: "bg-yellow-100 text-yellow-700 hover:shadow-[0_0_12px_rgba(234,179,8,0.45)]",
-  blue: "bg-blue-100 text-blue-700 hover:shadow-[0_0_12px_rgba(59,130,246,0.45)]",
-  purple: "bg-purple-100 text-purple-700 hover:shadow-[0_0_12px_rgba(168,85,247,0.45)]"
+// El color sigue significando la categoría (ver LegendItem), pero ahora
+// vive en un punto: el chip queda neutro y se lee igual con muchos colores juntos.
+const dotMap = {
+  red: "bg-red-400",
+  green: "bg-green-400",
+  orange: "bg-orange-400",
+  yellow: "bg-yellow-400",
+  blue: "bg-blue-400",
+  purple: "bg-purple-400",
 };
 
 const SkillsCard = ({ skill }) => {
   return (
     <div
-      className={`
-        py-[0.3rem] px-[1.3rem] mb-[1rem] mr-[1rem]
-        sm:py-[0.5rem] sm:px-[1.5rem]
-        rounded-[5px] font-semibold text-[1rem]
-        transition-all duration-200 ease-out hover:scale-110
-        ${colorMap[skill.color] || "bg-gray-100 text-gray-600"}
-      `}
+      className="
+        mb-[0.75rem] mr-[0.75rem] inline-flex items-center gap-2
+        rounded-md border border-black/10 bg-white
+        px-3 py-[0.35rem] sm:px-4 sm:py-[0.5rem]
+        text-[0.95rem] font-semibold text-fontItems
+        transition-colors duration-200 hover:border-primary/40
+      "
     >
+      <span
+        aria-hidden="true"
+        className={`h-2 w-2 shrink-0 rounded-full ${dotMap[skill.color] || "bg-gray-400"}`}
+      />
       {skill.name}
     </div>
   );
