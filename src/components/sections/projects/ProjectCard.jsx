@@ -22,7 +22,7 @@ const ProjectCard = ({ project, language, index = 0 }) => {
     >
       <div className={reversed ? "md:order-2" : ""}>
         {project.img ? (
-          <div className="overflow-hidden rounded-2xl bg-white ring-1 ring-black/10">
+          <div className="overflow-hidden rounded-2xl">
             <img
               src={project.img}
               alt={project.name}

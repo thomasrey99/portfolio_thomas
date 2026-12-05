@@ -59,7 +59,7 @@
     {
       "id": "1",
       "name": "Este portafolio",
-      "img": "/portfolio.jpg",
+      "img": "/portfolio.png",
       "sub": "Este es mi portafolio, el cual está construido con Next.js, Tailwind CSS, Next UI y CSS vanilla",
       "description": [
         "Este portafolio es una aplicación web personal construida con Next.js, JavaScript y Tailwind CSS, diseñada para mostrar mis proyectos, habilidades y experiencia profesional de una manera limpia y moderna.",
@@ -79,7 +79,7 @@
     {
       "id": "2",
       "name": "Rick and Morty Pedia",
-      "img": "/rk.jpg",
+      "img": "/rk.png",
       "sub": "Aplicación web desarrollada con Next.js, JavaScript y Tailwind CSS, que consume la API pública de Rick and Morty para explorar personajes, buscar por nombre, aplicar filtros dinámicos y ver detalles.",
       "description": [
         "Rick and Morty Pedia es una aplicación web construida con Next.js y JavaScript que consume la API pública oficial de Rick and Morty para mostrar y explorar los personajes de la serie.",

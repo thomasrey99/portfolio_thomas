@@ -38,7 +38,7 @@
         { "name": "CLIP", "color": "yellow" },
         { "name": "Qdrant", "color": "purple" }
       ]
-    },
+    }, 
     {
       "id": "5",
       "name": "Fact Linker",
@@ -59,7 +59,7 @@
     {
       "id": "1",
       "name": "This portfolio",
-      "img": "/portfolio.jpg",
+      "img": "/portfolio.png",
       "sub": "This is my portfolio, which is built with Next js, tailwind css, next UI and vanilla css",
       "description": [
         "This portfolio is a personal web application built with Next.js, JavaScript and Tailwind CSS, designed to showcase my projects, skills and professional experience in a clean and modern way.",
@@ -79,7 +79,7 @@
     {
       "id": "2",
       "name": "Rick and Morty Pedia",
-      "img": "/rk.jpg",
+      "img": "/rk.png",
       "sub": "Web application developed with Next.js, JavaScript, and Tailwind CSS, which consumes the Rick and Morty public API to explore characters, search by name, apply dynamic filters, and view details.",
       "description": [
         "Rick and Morty Pedia is a web application built with Next.js and JavaScript that consumes the official Rick and Morty public API to display and explore characters from the series.",
