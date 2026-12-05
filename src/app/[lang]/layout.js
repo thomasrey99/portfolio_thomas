@@ -3,6 +3,7 @@ import Header from "@/components/header";
 import Footer from "@/components/footer";
 import { NextUiProvider } from "@/context/NextUiProvider";
 import { Source_Sans_3 } from "next/font/google";
+import AosInit from "@/components/aosInit";
 
 const sourceSans = Source_Sans_3({
   subsets: ["latin"],
@@ -57,6 +58,7 @@ export default async function RootLayout({ children, params }) {
     <html lang={lang}>
       <body className={sourceSans.className}>
         <NextUiProvider>
+          <AosInit />
           <Header language={lang} />
           {children}
           <Footer language={lang} />

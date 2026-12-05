@@ -20,7 +20,11 @@ const ProjectCard = ({ project, language, index = 0 }) => {
       id={`${project.id}`}
       className="mb-20 grid grid-cols-1 items-center gap-8 last:mb-0 md:grid-cols-[1.4fr_1fr] md:gap-14"
     >
-      <div className={reversed ? "md:order-2" : ""}>
+      <div
+        className={reversed ? "md:order-2" : ""}
+        data-aos="flip-right"
+        data-aos-delay="150"  
+      >
         {project.img ? (
           <div className="overflow-hidden rounded-2xl">
             <img
@@ -42,7 +46,9 @@ const ProjectCard = ({ project, language, index = 0 }) => {
         )}
       </div>
 
-      <div className={`flex flex-col items-start ${reversed ? "md:order-1" : ""}`}>
+      <div 
+        className={`flex flex-col items-start ${reversed ? "md:order-1" : ""}`}
+      >
         {project.status && (
           <span className="mb-4 rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
             {project.status}

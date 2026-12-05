@@ -27,6 +27,9 @@
       "name": "API de búsqueda visual",
       "sub": "Servicio en Python y FastAPI que encuentra propiedades inmobiliarias visualmente similares a partir de embeddings de imágenes.",
       "img": "./infra.png",
+      "img_corrousel":[
+        "./img1_flow_tbcargo"
+      ],
       "description": [
         "Servicio de búsqueda por similitud de imágenes para el sector inmobiliario. Dada una imagen, devuelve propiedades visualmente parecidas.",
         "Usa CLIP para generar los embeddings de las imágenes y Qdrant como base de datos vectorial para almacenarlos y recuperarlos por similitud. Todo se expone mediante una API en Python y FastAPI.",

@@ -60,6 +60,9 @@
       "id": "1",
       "name": "This portfolio",
       "img": "/portfolio.png",
+      "img_corrousel": [
+        "./img1_flow_tbcargo.png"
+      ],
       "sub": "This is my portfolio, which is built with Next js, tailwind css, next UI and vanilla css",
       "description": [
         "This portfolio is a personal web application built with Next.js, JavaScript and Tailwind CSS, designed to showcase my projects, skills and professional experience in a clean and modern way.",
