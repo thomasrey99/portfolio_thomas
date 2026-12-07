@@ -20,7 +20,9 @@
         { "name": "REST APIs", "color": "yellow" },
         { "name": "Tailwind CSS", "color": "orange" },
         { "name": "JavaScript", "color": "red" }
-      ]
+      ],
+      "url":"",
+      "github":""
     },
     {
       "id": "4",
@@ -37,7 +39,9 @@
         { "name": "FastAPI", "color": "green" },
         { "name": "CLIP", "color": "yellow" },
         { "name": "Qdrant", "color": "purple" }
-      ]
+      ],
+      "url":"",
+      "github":"https://github.com/thomasrey99/Servicio-de-reconocimiento-de-imagenes"
     }, 
     {
       "id": "5",
@@ -54,7 +58,9 @@
         { "name": "Python", "color": "red" },
         { "name": "Embeddings", "color": "yellow" },
         { "name": "Qdrant", "color": "purple" }
-      ]
+      ],
+      "url":"",
+      "github":"https://github.com/thomasrey99/dai-vinculador-de-hechos-delictivos.git"
     },
     {
       "id": "1",
@@ -77,7 +83,8 @@
         { "name": "CSS 3", "color": "orange" },
         { "name": "HTML 5", "color": "orange" }
       ],
-      "url": "https://portfolio-thomas-sigma.vercel.app/en"
+      "url": "https://portfolio-thomas-sigma.vercel.app/es",
+      "github":"https://github.com/thomasrey99/portfolio_thomas.git"
     },
     {
       "id": "2",
@@ -94,7 +101,8 @@
         { "name": "Tailwind css", "color": "orange" },
         { "name": "Javascript", "color": "red" }
       ],
-      "url": "https://rm-pedia.vercel.app/characters"
+      "url": "https://rm-pedia.vercel.app/characters",
+      "github":"https://github.com/thomasrey99/Rk-Pedia.git"
     }
   ],
   "viewButton": "View details",
@@ -104,6 +112,7 @@
     "linksTitle": "Links",
     "buttons": {
       "liveButton": "View live",
+      "githubButton": "View on GitHub",
       "backButton": "Go back"
     }
   }
